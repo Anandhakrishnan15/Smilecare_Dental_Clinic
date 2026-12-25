@@ -25,7 +25,7 @@ export default function Treatments() {
       <section className="treatments-intro section-pad">
         <div className="container treatments-intro__inner"><span className="eyebrow">START WITH WHAT MATTERS TO YOU</span><h2>Every treatment begins<br />with an individual assessment.</h2><p>The information below is general and not a diagnosis or treatment recommendation. A dental professional can discuss your concerns, options and next steps with you.</p></div>
       </section>
-      <section className="treatment-directory section-pad section-soft">
+      {/* <section className="treatment-directory section-pad section-soft">
         <div className="container">
           <div className="treatment-filter" aria-label="Filter treatments">
             <span>Browse topics</span>
@@ -40,7 +40,7 @@ export default function Treatments() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
       <section className="treatment-disclaimer section-pad">
         <div className="container treatment-disclaimer__inner"><span className="eyebrow">A NOTE ON THIS PAGE</span><p>Treatment availability has not yet been confirmed. No outcomes, prices or eligibility are promised here. Please contact Smilecare to ask about current services and arrange a professional assessment.</p><Link className="text-link" to="/contact-us">Talk with the clinic <ArrowUpRight size={15} /></Link></div>
       </section>
